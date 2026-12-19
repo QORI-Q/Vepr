@@ -1,0 +1,67 @@
+body{
+  font-family: Comic Sans MS;
+  margin: 0;
+  background-image:linear-gradient(to top ,#593400,#7d0700) ;
+  
+  
+}
+
+/*Зроби цей сайт красивим 😉*/
+
+
+.vepr{
+    display: flex;
+    align-content: flex-start;
+}
+
+.vepr_n {
+    text-align: center;
+    margin: 40px;
+    color: white;
+}
+
+nav {
+    margin:50px;
+}
+
+a {
+    text-decoration: none;
+    color: yellow;  
+    transition: all 0.7s;
+    align-items: baseline;
+}
+
+a:hover {
+    font-size: 30px;
+    transition:all 0.7s;
+    border: solid black 2px;
+    background-color: black;
+    border-radius: 30%;
+}
+
+a:active {
+    background-color: purple;
+}
+
+img {
+    width: 100px;
+    align-items:baseline;
+}
+
+main{
+    align-items: baseline;
+}
+
+.menu_2{
+    display:flex;
+    align-items: center; 
+    gap: 20px;
+}
+
+.d {
+    color: red;
+}
+
+p {
+    color: white;
+}
